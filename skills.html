@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Skills | Anuja Patil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+<div class="nav-minimal">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="skills.html"class="active">Skills</a>
+  <a href="projects.html">Projects</a>
+  <a href="certifications.html">Certifications</a>
+</div>
+
+  <!-- SKILLS SECTION -->
+<section class="skills-section">
+
+  <h1 class="section-title">Skills</h1>
+  <p class="section-subtitle">
+    Skills I actively apply and strengthen through projects and leadership.
+  </p>
+
+  <!-- SKILLS GRID -->
+  <div class="skills-grid">
+
+    <!-- CARD 1 -->
+    <div class="skills-grid">
+
+  <div class="flip-card programming">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3>💻 Programming Languages</h3>
+      </div>
+      <div class="flip-card-back">
+        <ul> 
+          <li>Java (Object-Oriented Programming)</li> 
+          <li>C (Core Programming & Logic Building)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="flip-card web">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3>🌐 Web Technologies</h3>
+      </div>
+      <div class="flip-card-back">
+        <ul>
+          <li>HTML5 (Semantic & Responsive Design)</li>
+          <li>CSS3 (Flexbox, Grid, Animations)</li>
+          <li>JavaScript (DOM Manipulation & Interactivity)<li> JavaScript<span class="level">Advanced</span></li></li>
+          <li>React.js (Component-Based UI)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card iot">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3>🔧 IoT & Tools</h3>
+      </div>
+      <div class="flip-card-back">
+        <ul>
+          <li>Git & Github</li>
+          <li>VS Code</li>
+          <li>Browser DevTools</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  </div>
+
+</div>
+</section>
+
+<script>
+  document.querySelectorAll('.flip-card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.querySelector('.flip-card-inner').classList.toggle('flipped');
+    });
+  });
+</script>
+
+</body>
+</html>
